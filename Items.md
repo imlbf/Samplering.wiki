@@ -1,5 +1,5 @@
 #Items
 
 ##Routes
-
-<code>asdasd<code>
+Return all items
+>GET /items
