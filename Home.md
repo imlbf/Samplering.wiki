@@ -3,4 +3,5 @@
 ##Documentation:
 ### The Api routes:
 
->/items
+> [Items routes](https://github.com/imlbf/Samplering/wiki/Items)
+> [Places routes](https://github.com/imlbf/Samplering/wiki/Places)
