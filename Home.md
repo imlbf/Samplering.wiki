@@ -25,3 +25,4 @@ Tabela t Places:
   t.datetime "created_at", null: false
   t.datetime "updated_at", null: false
 end
+***
