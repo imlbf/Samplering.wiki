@@ -8,15 +8,15 @@
 
 >POST /items
 
+###Return a item
+
+>GET /items/item_id
+
 >Parameters
 > * nome : string
 > * preco : float
 > * descricao : string
 > * image_url : string
-
-###Return a item
-
->GET /items/item_id
 
 ###Editing a item
 >PATCH/PUT /items/item_id
@@ -25,3 +25,7 @@
 > * preco : float
 > * descricao : string
 > * image_url : string
+
+###Deleting a item
+
+>DELETE /items/item_id
