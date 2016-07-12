@@ -8,8 +8,8 @@
 
 >POST /items
 
->Params
-> * nome
-> * preco
-> * descricao
-> * image_url
+>Parameters
+> * nome : string
+> * preco : float
+> * descricao : string
+> * image_url : string
