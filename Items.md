@@ -8,8 +8,8 @@
 
 >POST /items
 
-Params
-* nome
-* preco
-* descricao
-* image_url
+>Params
+> * nome
+> * preco
+> * descricao
+> * image_url
