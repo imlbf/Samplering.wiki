@@ -1,6 +1,4 @@
-#Places
-
-##Routes
+##Routes:
 ###Return all places:
 >GET /places
 
