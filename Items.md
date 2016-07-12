@@ -13,3 +13,7 @@
 > * preco : float
 > * descricao : string
 > * image_url : string
+
+###Return a item
+
+>GET /items/item_id
