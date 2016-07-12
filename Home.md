@@ -1,5 +1,7 @@
 #Welcome to the Samplering wiki!
 
+Server: https://samplering.herokuapp.com
+
 ##Documentation:
 ### The Api routes:
 
