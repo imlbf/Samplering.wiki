@@ -1,31 +1,31 @@
 #Items
 
 ##Routes
-###Return all items
+###Return all items:
 >GET /items
 
-###Create a item
+###Create a item:
 
 >POST /items
 
-###Return a item
+###Return a item:
 
 >GET /items/item_id
 
->Parameters
+>Parameters:
 > * nome : string
 > * preco : float
 > * descricao : string
 > * image_url : string
 
-###Editing a item
+###Editing a item:
 >PATCH/PUT /items/item_id
->Parameters
+>Parameters:
 > * nome : string
 > * preco : float
 > * descricao : string
 > * image_url : string
 
-###Deleting a item
+###Deleting a item:
 
 >DELETE /items/item_id
