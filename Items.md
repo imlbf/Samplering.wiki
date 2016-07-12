@@ -4,13 +4,13 @@
 ###Return all items:
 >GET /items
 
-###Create a item:
-
->POST /items
-
 ###Return a item:
 
 >GET /items/item_id
+
+###Create a item:
+
+>POST /items
 
 >Parameters:
 > * nome : string
