@@ -9,7 +9,7 @@
 >POST /items
 
 Params
-1 nome
-2 preco
-3 descricao
-4 image_url
+* nome
+* preco
+* descricao
+* image_url
