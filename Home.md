@@ -10,10 +10,10 @@
  
 ### The DB Schema
 
->Tabela t Items:
->  t.string   "nome"
->  t.float    "preco"
->  t.string   "descricao"
+>+Tabela t Items:
+>  +t.string   "nome"
+>  +t.float    "preco"
+>  +t.string   "descricao"
 >  t.string   "image_url"
 >  t.datetime "created_at", null: false
 >  t.datetime "updated_at", null: false
